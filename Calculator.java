@@ -14,7 +14,7 @@ class Calculator {
         System.out.println("Modulus = "+(a%b));
 
         if (b != 0)
-            System.out.println("Division = " + (a/b));
+            System.out.println("Error: Cannot divide by zero");
         else
             System.out.println("Cannot divide by zero");
 
